@@ -1,0 +1,32 @@
+# === BẢO MẬT (KHÔNG PUSH SECRET / CREDENTIAL) ===
+Gateway_G01_Simple/gateway_config.h
+FloodWarningApp/app/google-services.json
+FloodWarningApp/local.properties
+.firebaserc
+
+# === FILE NẶNG / RÁC / BACKUP / TÀI LIỆU CÁ NHÂN ===
+gradle-8.9-bin.zip
+gradle_dist/
+backups/
+backup_before_*/
+*.zip
+*.bin
+*.docx
+*.pdf
+*.html
+Phản biện Đồ án Tốt nghiệp*
+
+# === ANDROID & GRADLE BUILD ARTIFACTS ===
+FloodWarningApp/.gradle/
+FloodWarningApp/.idea/
+FloodWarningApp/build/
+FloodWarningApp/app/build/
+FloodWarningApp/functions/node_modules/
+*.apk
+*.ap_
+*.iml
+
+# === FIREBASE CACHE & OS ===
+.firebase/
+.DS_Store
+Thumbs.db

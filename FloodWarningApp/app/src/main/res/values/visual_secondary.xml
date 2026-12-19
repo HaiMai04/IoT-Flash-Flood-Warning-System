@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="visual_secondary_tile">#E5F0EA</color>
+    <color name="visual_secondary_track">#EDEFEB</color>
+    <color name="visual_secondary_state">#EFF3EF</color>
+
+    <string name="visual_secondary_time_1h">1 giờ</string>
+    <string name="visual_secondary_time_6h">6 giờ</string>
+    <string name="visual_secondary_time_24h">24 giờ</string>
+    <string name="visual_secondary_stat_current">Hiện tại</string>
+    <string name="visual_secondary_stat_high">Cao nhất</string>
+    <string name="visual_secondary_stat_low">Thấp nhất</string>
+    <string name="visual_secondary_danger">Nguy hiểm</string>
+    <string name="visual_secondary_warning">Cảnh báo</string>
+    <string name="visual_secondary_safe">An toàn</string>
+    <string name="visual_secondary_waiting_title">Đang tải</string>
+    <string name="visual_secondary_offline_title">Mất kết nối</string>
+    <string name="visual_secondary_unavailable_title">Dữ liệu chưa sẵn sàng</string>
+    <string name="visual_secondary_empty_title">Chưa có đủ dữ liệu</string>
+    <string name="visual_secondary_history_empty_title">Chưa có sự kiện</string>
+    <string name="visual_secondary_water_no_history"><b>Chưa có lịch sử mực nước</b>\nSố đo hiện tại có ở tab Tổng quan.</string>
+
+    <style name="VisualSecondaryHeaderIcon">
+        <item name="android:layout_width">46dp</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:background">@drawable/bg_visual_secondary_icon_tile</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:padding">11dp</item>
+        <item name="tint">@color/primary</item>
+    </style>
+
+    <style name="VisualSecondaryHeaderTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">27sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="VisualSecondaryHeaderSubtitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="VisualSecondaryTimeChip">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_visual_secondary_segment</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:padding">6dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="VisualSecondaryTrendCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+
+    <style name="VisualSecondaryChartContent">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="VisualSecondaryChartTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:drawableTint">@color/primary</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="VisualSecondaryDataState">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:background">@drawable/bg_visual_secondary_state</item>
+        <item name="android:drawableStart">@drawable/ic_visual_no_history</item>
+        <item name="android:drawableTint">@color/text_secondary</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="VisualSecondaryStat">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+
+    <style name="VisualSecondaryStatLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="VisualSecondaryStatValue">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:text">@string/trend_unavailable_value</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

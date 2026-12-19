@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_danger_title">⚠ CẢNH BÁO NGUY HIỂM</string>
+    <string name="notification_danger_message">Nguy cơ lũ quét ở mức NGUY HIỂM. Hãy theo dõi hướng dẫn từ địa phương.</string>
+    <string name="notification_danger_with_risk">Nguy cơ lũ quét ở mức NGUY HIỂM. Điểm nguy cơ %1$.1f / 100. Hãy theo dõi hướng dẫn từ địa phương.</string>
+</resources>

@@ -1,0 +1,27 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "live": {
+      ".read": true,
+      ".write": "(auth != null && auth.uid === 'gsSKiIArzXe6PHp6wzXNH4jNma93') || (newData.child('gateway/uid').val() === 'gsSKiIArzXe6PHp6wzXNH4jNma93' && newData.child('gateway/deviceKey').val() === 'G01_SECURE_AUTH_gsSKiIArzXe6PHp6wzXNH4jNma93')"
+    },
+
+    "history": {
+      ".read": true,
+      "events": {
+        ".indexOn": ["timestamp"],
+        "$eventId": {
+          ".write": "(auth != null && auth.uid === 'gsSKiIArzXe6PHp6wzXNH4jNma93') || (newData.child('uid').val() === 'gsSKiIArzXe6PHp6wzXNH4jNma93' && newData.child('deviceKey').val() === 'G01_SECURE_AUTH_gsSKiIArzXe6PHp6wzXNH4jNma93')"
+        }
+      },
+      "rain": {
+        ".indexOn": ["timestamp"],
+        "$rainId": {
+          ".write": "(auth != null && auth.uid === 'gsSKiIArzXe6PHp6wzXNH4jNma93') || (newData.child('uid').val() === 'gsSKiIArzXe6PHp6wzXNH4jNma93' && newData.child('deviceKey').val() === 'G01_SECURE_AUTH_gsSKiIArzXe6PHp6wzXNH4jNma93')"
+        }
+      }
+    }
+  }
+}

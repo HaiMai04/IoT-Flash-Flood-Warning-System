@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical">
+
+    <!-- MAIN CONTENT FRAME -->
+    <FrameLayout
+        android:id="@+id/content_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <include layout="@layout/home_overview" />
+
+        <!-- Xu hướng -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/container_trends"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        style="@style/VisualSecondaryHeaderIcon"
+                        android:src="@drawable/ic_trending_up" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/VisualSecondaryHeaderTitle"
+                            android:text="@string/nav_trends" />
+
+                        <TextView
+                            style="@style/VisualSecondaryHeaderSubtitle"
+                            android:text="@string/trend_subtitle" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="14dp"
+                    android:background="@drawable/bg_visual_secondary_track"
+                    android:orientation="horizontal"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/chip_time_1h"
+                        style="@style/VisualSecondaryTimeChip"
+                        android:text="@string/visual_secondary_time_1h"
+                        android:textColor="@color/primary"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/chip_time_6h"
+                        style="@style/VisualSecondaryTimeChip"
+                        android:text="@string/visual_secondary_time_6h" />
+
+                    <TextView
+                        android:id="@+id/chip_time_24h"
+                        style="@style/VisualSecondaryTimeChip"
+                        android:text="@string/visual_secondary_time_24h" />
+                </LinearLayout>
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/VisualSecondaryTrendCard">
+
+                    <LinearLayout style="@style/VisualSecondaryChartContent">
+
+                        <TextView
+                            style="@style/VisualSecondaryChartTitle"
+                            android:drawableStart="@drawable/ic_trending_up"
+                            android:text="@string/trend_risk_title" />
+
+                        <com.example.floodwarning.view.TrendChartView
+                            android:id="@+id/trend_chart_view"
+                            android:layout_width="match_parent"
+                            android:layout_height="240dp"
+                            android:layout_marginTop="10dp"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/tv_risk_trend_state"
+                            style="@style/VisualSecondaryDataState"
+                            android:text="@string/trend_loading" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:background="@drawable/bg_visual_secondary_track"
+                            android:orientation="horizontal"
+                            android:paddingVertical="10dp">
+
+                            <LinearLayout style="@style/VisualSecondaryStat">
+
+                                <TextView
+                                    style="@style/VisualSecondaryStatLabel"
+                                    android:text="@string/visual_secondary_stat_current" />
+
+                                <TextView
+                                    android:id="@+id/tv_stat_current_risk"
+                                    style="@style/VisualSecondaryStatValue"
+                                    android:textColor="@color/primary" />
+                            </LinearLayout>
+
+                            <LinearLayout style="@style/VisualSecondaryStat">
+
+                                <TextView
+                                    style="@style/VisualSecondaryStatLabel"
+                                    android:text="@string/visual_secondary_stat_high" />
+
+                                <TextView
+                                    android:id="@+id/tv_stat_max_risk"
+                                    style="@style/VisualSecondaryStatValue" />
+                            </LinearLayout>
+
+                            <LinearLayout style="@style/VisualSecondaryStat">
+
+                                <TextView
+                                    style="@style/VisualSecondaryStatLabel"
+                                    android:text="@string/visual_secondary_stat_low" />
+
+                                <TextView
+                                    android:id="@+id/tv_stat_min_risk"
+                                    style="@style/VisualSecondaryStatValue" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/VisualSecondaryTrendCard">
+
+                    <LinearLayout style="@style/VisualSecondaryChartContent">
+
+                        <TextView
+                            style="@style/VisualSecondaryChartTitle"
+                            android:drawableStart="@drawable/ic_rain"
+                            android:text="@string/trend_rain_title" />
+
+                        <com.example.floodwarning.view.TrendChartView
+                            android:id="@+id/rain_chart_view"
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp"
+                            android:layout_marginTop="8dp"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/tv_rain_trend_state"
+                            style="@style/VisualSecondaryDataState"
+                            android:text="@string/trend_loading" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/VisualSecondaryTrendCard">
+
+                    <LinearLayout style="@style/VisualSecondaryChartContent">
+
+                        <TextView
+                            style="@style/VisualSecondaryChartTitle"
+                            android:drawableStart="@drawable/ic_water"
+                            android:text="@string/trend_water_title" />
+
+                        <TextView
+                            style="@style/VisualSecondaryDataState"
+                            android:text="@string/visual_secondary_water_no_history" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <!-- Cảnh báo -->
+        <LinearLayout
+            android:id="@+id/container_alerts"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    style="@style/VisualSecondaryHeaderIcon"
+                    android:src="@drawable/ic_notifications" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/VisualSecondaryHeaderTitle"
+                        android:text="@string/history_title" />
+
+                    <TextView
+                        style="@style/VisualSecondaryHeaderSubtitle"
+                        android:text="@string/history_subtitle" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_alerts"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:paddingBottom="10dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_empty_alerts"
+                style="@style/VisualSecondaryDataState"
+                android:layout_marginTop="0dp"
+                android:text="@string/history_loading" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- ================================================================= -->
+    <!-- BOTTOM NAVIGATION (EMERGENCY ONE-HANDED USAGE)                     -->
+    <!-- ================================================================= -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="64dp"
+        android:background="@color/surface"
+        app:elevation="5dp"
+        app:itemActiveIndicatorStyle="@style/Widget.FloodWarning.VisualNavIndicator"
+        app:itemTextAppearanceActive="@style/TextAppearance.FloodWarning.VisualNav"
+        app:itemTextAppearanceInactive="@style/TextAppearance.FloodWarning.VisualNav"
+        app:itemIconTint="@color/bottom_nav_item"
+        app:itemTextColor="@color/bottom_nav_item"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>

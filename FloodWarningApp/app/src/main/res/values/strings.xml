@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cảnh Báo Lũ Quét</string>
+    <string name="title_header">HỆ THỐNG GIÁM SÁT VÀ CẢNH BÁO LŨ QUÉT</string>
+    <string name="subtitle_header">Đồ án tốt nghiệp — IoT &amp; WSN</string>
+
+    <string name="label_risk_title">ĐIỂM NGUY CƠ TỔNG HỢP</string>
+    <string name="label_risk_max">/ 100</string>
+    <string name="label_safe">AN TOÀN</string>
+    <string name="label_warning">CẢNH BÁO</string>
+    <string name="label_danger">NGUY HIỂM</string>
+    <string name="label_nodata">CHƯA ĐỦ DỮ LIỆU</string>
+    <string name="label_disconnected">MẤT KẾT NỐI</string>
+
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_trends">Xu hướng</string>
+    <string name="nav_alerts">Cảnh báo</string>
+    <string name="home_title">CẢNH BÁO LŨ QUÉT</string>
+    <string name="home_risk_title">Điểm nguy cơ (Risk)</string>
+    <string name="home_updated_at">Cập nhật %1$s</string>
+    <string name="home_waiting">Đang chờ dữ liệu từ Gateway</string>
+    <string name="home_age_seconds">%1$d giây trước</string>
+    <string name="home_age_minutes">%1$d phút trước</string>
+    <string name="home_stale">Gateway chưa gửi dữ liệu mới. Các số đo bên dưới là bản ghi gần nhất, chỉ để tham khảo.</string>
+    <string name="home_risk_unavailable">Cần dữ liệu hợp lệ từ các trạm đo để đánh giá nguy cơ.</string>
+    <string name="home_risk_warning">Theo dõi các cập nhật cảnh báo tại khu vực.</string>
+    <string name="home_risk_danger">Chú ý thông tin cảnh báo và hướng dẫn của cơ quan địa phương.</string>
+    <string name="home_risk_danger_badge">⚠ NGUY HIỂM</string>
+    <string name="home_empty_value">—</string>
+    <string name="home_connections">Kết nối</string>
+    <string name="connection_n01">N01</string>
+    <string name="connection_n02">N02</string>
+    <string name="connection_gateway">GW</string>
+    <string name="connection_cellular">4G</string>
+    <string name="connection_firebase">FB</string>
+    <string name="connection_status_format">%1$s\n%2$s</string>
+    <string name="connection_description_format">%1$s, %2$s</string>
+    <string name="connection_name_n01">Trạm N01</string>
+    <string name="connection_name_n02">Trạm N02</string>
+    <string name="connection_name_gateway">Gateway G01</string>
+    <string name="connection_name_cellular">Mạng 4G của Gateway</string>
+    <string name="connection_name_firebase">Firebase</string>
+    <string name="connection_online">Online</string>
+    <string name="connection_cellular_online">Kết nối</string>
+    <string name="connection_offline">Mất</string>
+    <string name="connection_waiting">Chờ</string>
+    <string name="connection_stale">Cũ</string>
+    <string name="connection_online_description">đang kết nối</string>
+    <string name="connection_offline_description">mất kết nối</string>
+    <string name="connection_waiting_description">chưa có trạng thái</string>
+    <string name="connection_stale_description">trạng thái đã quá hạn</string>
+
+    <string name="home_sensors">Chỉ số quan trắc</string>
+    <string name="home_sensor_hint">Chạm vào thẻ để xem chi tiết</string>
+    <string name="sensor_details_collapsed">Đang thu gọn</string>
+    <string name="sensor_details_expanded">Đang mở chi tiết</string>
+    <string name="sensor_rain">Mưa</string>
+    <string name="sensor_soil">Bão hòa đất</string>
+    <string name="sensor_tilt">Biến dạng sườn</string>
+    <string name="sensor_water">Mực nước</string>
+    <string name="sensor_rain_detail">Cường độ mưa tại N01, theo cửa sổ 10 phút</string>
+    <string name="sensor_soil_detail">Chỉ số bão hòa đất tương đối tại N01</string>
+    <string name="sensor_tilt_detail">Độ lệch sườn tại N01 so với vị trí ban đầu</string>
+    <string name="sensor_water_detail">Mực nước lòng suối tại N02</string>
+    <string name="sensor_rain_total">Mưa tích lũy trong phiên</string>
+    <string name="sensor_rain_tips">Số lần lật gầu</string>
+    <string name="sensor_soil_adc">Giá trị ADC</string>
+    <string name="sensor_tilt_status">Trạng thái biến dạng sườn</string>
+    <string name="sensor_water_distance">Khoảng cách siêu âm</string>
+    <string name="sensor_rain_score" formatted="false">Điểm mưa (45%)</string>
+    <string name="sensor_soil_score" formatted="false">Điểm bão hòa đất (25%)</string>
+    <string name="sensor_tilt_score" formatted="false">Điểm biến dạng (15%)</string>
+    <string name="sensor_water_score" formatted="false">Điểm mực nước (15%)</string>
+    <string name="sensor_contribution">Đóng góp vào Risk</string>
+    <string name="sensor_normal">BÌNH THƯỜNG</string>
+    <string name="sensor_missing">Chưa nhận dữ liệu</string>
+    <string name="sensor_invalid">Không có dữ liệu hợp lệ</string>
+    <string name="sensor_missing_badge">CHƯA CÓ DỮ LIỆU</string>
+    <string name="sensor_invalid_badge">DỮ LIỆU KHÔNG HỢP LỆ</string>
+    <string name="sensor_soil_uncalibrated">Chưa hiệu chuẩn</string>
+    <string name="sensor_soil_saturated">Bão hòa</string>
+    <string name="sensor_soil_high">Ẩm cao</string>
+    <string name="sensor_tilt_slide">Sạt trượt</string>
+    <string name="sensor_tilt_moving">Dịch chuyển</string>
+    <string name="sensor_tilt_stable">Ổn định</string>
+    <string name="sensor_tilt_slide_detail">Sạt trượt rõ rệt (≥10°)</string>
+    <string name="sensor_tilt_moving_detail">Có dịch chuyển (5° đến dưới 10°)</string>
+    <string name="sensor_tilt_stable_detail">Biến dạng sườn ổn định (&lt;5°)</string>
+    <string name="sensor_water_flood">Lũ cao</string>
+    <string name="sensor_water_rising">Dâng cao</string>
+
+    <string name="notification_channel_name">Cảnh báo lũ quét</string>
+    <string name="notification_channel_desc">Nhận cảnh báo tức thời khi hệ thống chuyển sang mức NGUY HIỂM</string>
+    <string name="history_title">Nhật ký cảnh báo</string>
+    <string name="history_subtitle">Chuyển mức nguy cơ và kết nối trạm đo</string>
+    <string name="history_loading">Đang tải lịch sử cảnh báo…</string>
+    <string name="history_offline_hint">Đang chờ kết nối để tải lịch sử cảnh báo.</string>
+    <string name="history_empty">Chưa có bản ghi cảnh báo nào.</string>
+    <string name="history_read_error">Không thể đọc lịch sử cảnh báo.</string>
+    <string name="history_unknown_time">Chưa xác định thời gian</string>
+    <string name="history_type_level">Chuyển mức cảnh báo</string>
+    <string name="history_type_node">Kết nối trạm đo</string>
+    <string name="history_type_rain">Bản ghi mưa</string>
+    <string name="history_type_periodic">Mẫu định kỳ</string>
+    <string name="history_type_system">Sự kiện hệ thống</string>
+    <string name="history_danger">⚠ NGUY HIỂM</string>
+    <string name="history_online">Đã kết nối</string>
+    <string name="history_offline">Mất kết nối</string>
+    <string name="history_risk_value">Risk %1$s / 100</string>
+    <string name="trend_subtitle">Điểm Risk từ sự kiện và cường độ mưa đã ghi nhận</string>
+    <string name="trend_risk_title">Diễn biến điểm Risk</string>
+    <string name="trend_rain_title">Cường độ mưa</string>
+    <string name="trend_water_title">Mực nước</string>
+    <string name="trend_risk_unit">điểm</string>
+    <string name="trend_rain_unit">mm/h</string>
+    <string name="trend_loading">Đang tải dữ liệu lịch sử…</string>
+    <string name="trend_waiting_connection">Đang chờ kết nối để tải dữ liệu lịch sử.</string>
+    <string name="trend_empty">Chưa đủ dữ liệu lịch sử để hiển thị xu hướng.</string>
+    <string name="trend_read_error">Không thể đọc dữ liệu lịch sử.</string>
+    <string name="trend_unavailable_value">--</string>
+    <string name="trend_warning_line">40 · Cảnh báo</string>
+    <string name="trend_danger_line">70 · Nguy hiểm</string>
+    <string name="trend_chart_accessibility">Có %1$d mẫu từ %2$s đến %3$s. Giá trị ghi nhận gần nhất %4$s.</string>
+</resources>

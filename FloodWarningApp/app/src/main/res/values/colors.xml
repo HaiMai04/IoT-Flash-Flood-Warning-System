@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00766B</color>
+    <color name="primary_dark">#17313A</color>
+    <color name="accent">#087E75</color>
+    <color name="background">#F6F5EF</color>
+    <color name="surface">#FFFEFA</color>
+
+    <!-- Màu trạng thái cảnh báo Risk -->
+    <color name="color_safe">#17604D</color>
+    <color name="color_safe_bg">#E5F2E9</color>
+    <color name="color_safe_border">#BDD9CA</color>
+
+    <color name="color_warning">#894407</color>
+    <color name="color_warning_bg">#FBEDD5</color>
+    <color name="color_warning_border">#E8CB9E</color>
+
+    <color name="color_danger">#A82630</color>
+    <color name="color_danger_bg">#FBE7E4</color>
+    <color name="color_danger_border">#EDBCB9</color>
+
+    <color name="color_gray">#465B66</color>
+    <color name="color_gray_bg">#EAEFED</color>
+    <color name="color_gray_border">#CBD6D3</color>
+    <color name="divider">#E0E4DD</color>
+    <color name="pill_background">#F0F2F5</color>
+
+    <color name="color_info">#0288D1</color>
+    <color name="color_info_bg">#E1F5FE</color>
+
+    <!-- Biểu đồ & Chips -->
+    <color name="chart_line">#00766B</color>
+    <color name="chart_fill">#2200766B</color>
+    <color name="chart_grid">#DDE4DF</color>
+    <color name="chip_selected_bg">#DCEFE9</color>
+    <color name="chip_selected_text">#00675D</color>
+
+    <color name="text_primary">#142C3A</color>
+    <color name="text_secondary">#425762</color>
+    <color name="text_muted">#52636B</color>
+    <color name="history_warning_text">#8A4200</color>
+</resources>

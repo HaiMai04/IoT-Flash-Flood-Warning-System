@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="visual_vector_ink">#142C3A</color>
+    <color name="visual_nav_active">#00766B</color>
+    <color name="visual_nav_inactive">#51646B</color>
+    <color name="visual_nav_active_surface">#D9EEE8</color>
+
+    <style name="Widget.FloodWarning.VisualNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:width">56dp</item>
+        <item name="android:height">30dp</item>
+        <item name="marginHorizontal">8dp</item>
+        <item name="android:color">@color/visual_nav_active_surface</item>
+    </style>
+
+    <style name="TextAppearance.FloodWarning.VisualNav" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+</resources>
